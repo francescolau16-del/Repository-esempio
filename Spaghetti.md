@@ -6,3 +6,4 @@ Uno dei miei piatti preferiti:
 *spaghetti
 *olio
 *formaggio
+*prezzemolo
